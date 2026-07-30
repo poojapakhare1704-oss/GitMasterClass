@@ -1,0 +1,53 @@
+name: Employee Management API CI
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "EmployeeManagement.sln"
+      - "EmployeeManagementAPI/**"
+      - ".github/workflows/dotnet-ci.yml"
+
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "EmployeeManagement.sln"
+      - "EmployeeManagementAPI/**"
+      - ".github/workflows/dotnet-ci.yml"
+
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build and Publish API
+    runs-on: windows-latest
+
+    steps:
+      - name: Download source code
+        uses: actions/checkout@v4
+
+      - name: Install .NET 10 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Display .NET version
+        run: dotnet --version
+
+      - name: Restore NuGet packages
+        run: dotnet restore EmployeeManagement.sln
+
+      - name: Build solution
+        run: dotnet build EmployeeManagement.sln --configuration Release --no-restore
+
+      - name: Publish API
+        run: dotnet publish EmployeeManagementAPI/EmployeeManagementAPI.csproj --configuration Release --no-build --output "${{ github.workspace }}/publish"
+
+      - name: Upload published artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: EmployeeManagementAPI-${{ github.run_number }}
+          path: ${{ github.workspace }}/publish
+          if-no-files-found: error
