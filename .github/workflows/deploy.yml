@@ -1,0 +1,12 @@
+name: Employee Management API CD
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: windows-latest
+
+    steps:
+      - name: CD pipeline started
+        run: Write-Host "CD pipeline has started successfully."
