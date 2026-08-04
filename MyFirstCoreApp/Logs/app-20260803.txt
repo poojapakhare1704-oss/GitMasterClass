@@ -1,0 +1,80 @@
+2026-08-03 16:29:32.665 +05:30 [INF] Now listening on: http://localhost:5101
+2026-08-03 16:29:32.718 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-03 16:29:32.720 +05:30 [INF] Hosting environment: Development
+2026-08-03 16:29:32.721 +05:30 [INF] Content root path: F:\C# Project\Dot Net Core\AspNetCoreLearning\MyFirstCoreApp
+2026-08-03 16:29:44.169 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5101/api/employees/1 - null null
+2026-08-03 16:29:44.211 +05:30 [INF] Executing endpoint 'MyFirstCoreApp.Controllers.EmployeesController.GetEmployeeById (MyFirstCoreApp)'
+2026-08-03 16:29:44.226 +05:30 [INF] Route matched with {action = "GetEmployeeById", controller = "Employees"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetEmployeeById(Int32) on controller MyFirstCoreApp.Controllers.EmployeesController (MyFirstCoreApp).
+2026-08-03 16:29:44.248 +05:30 [INF] Fetching employee with Id: 1
+2026-08-03 16:29:44.250 +05:30 [INF] Employee found with Id: 1
+2026-08-03 16:29:44.264 +05:30 [INF] Executing OkObjectResult, writing value of type 'MyFirstCoreApp.Models.Employee'.
+2026-08-03 16:29:44.276 +05:30 [INF] Executed action MyFirstCoreApp.Controllers.EmployeesController.GetEmployeeById (MyFirstCoreApp) in 35.944ms
+2026-08-03 16:29:44.290 +05:30 [INF] Executed endpoint 'MyFirstCoreApp.Controllers.EmployeesController.GetEmployeeById (MyFirstCoreApp)'
+2026-08-03 16:29:44.293 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5101/api/employees/1 - 200 null application/json; charset=utf-8 125.3571ms
+2026-08-03 16:29:47.240 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5101/api/employees/2 - null null
+2026-08-03 16:29:47.249 +05:30 [INF] Executing endpoint 'MyFirstCoreApp.Controllers.EmployeesController.GetEmployeeById (MyFirstCoreApp)'
+2026-08-03 16:29:47.254 +05:30 [INF] Route matched with {action = "GetEmployeeById", controller = "Employees"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetEmployeeById(Int32) on controller MyFirstCoreApp.Controllers.EmployeesController (MyFirstCoreApp).
+2026-08-03 16:29:47.267 +05:30 [INF] Fetching employee with Id: 2
+2026-08-03 16:29:47.270 +05:30 [INF] Employee found with Id: 2
+2026-08-03 16:29:47.272 +05:30 [INF] Executing OkObjectResult, writing value of type 'MyFirstCoreApp.Models.Employee'.
+2026-08-03 16:29:47.282 +05:30 [INF] Executed action MyFirstCoreApp.Controllers.EmployeesController.GetEmployeeById (MyFirstCoreApp) in 15.8324ms
+2026-08-03 16:29:47.284 +05:30 [INF] Executed endpoint 'MyFirstCoreApp.Controllers.EmployeesController.GetEmployeeById (MyFirstCoreApp)'
+2026-08-03 16:29:47.286 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5101/api/employees/2 - 200 null application/json; charset=utf-8 46.6125ms
+2026-08-03 16:29:50.911 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5101/api/employees/100 - null null
+2026-08-03 16:29:50.934 +05:30 [INF] Executing endpoint 'MyFirstCoreApp.Controllers.EmployeesController.GetEmployeeById (MyFirstCoreApp)'
+2026-08-03 16:29:50.936 +05:30 [INF] Route matched with {action = "GetEmployeeById", controller = "Employees"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetEmployeeById(Int32) on controller MyFirstCoreApp.Controllers.EmployeesController (MyFirstCoreApp).
+2026-08-03 16:29:50.943 +05:30 [INF] Fetching employee with Id: 100
+2026-08-03 16:29:50.951 +05:30 [WRN] Employee not found with Id: 100
+2026-08-03 16:29:50.952 +05:30 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-08-03 16:29:50.959 +05:30 [INF] Executed action MyFirstCoreApp.Controllers.EmployeesController.GetEmployeeById (MyFirstCoreApp) in 15.9371ms
+2026-08-03 16:29:50.967 +05:30 [INF] Executed endpoint 'MyFirstCoreApp.Controllers.EmployeesController.GetEmployeeById (MyFirstCoreApp)'
+2026-08-03 16:29:50.968 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5101/api/employees/100 - 404 null text/plain; charset=utf-8 57.2375ms
+2026-08-03 16:31:45.147 +05:30 [INF] Application is shutting down...
+2026-08-03 16:34:34.772 +05:30 [INF] Fetching employee with Id: 100
+2026-08-03 16:34:35.161 +05:30 [WRN] Employee not found with Id: 100
+2026-08-03 16:34:37.972 +05:30 [INF] Fetching employee with Id: 1
+2026-08-03 16:34:37.973 +05:30 [INF] Employee found with Id: 1
+2026-08-03 16:35:18.745 +05:30 [INF] Fetching employee with Id: 5
+2026-08-03 16:35:18.749 +05:30 [WRN] Employee not found with Id: 5
+2026-08-03 17:04:18.451 +05:30 [INF] Fetching employee with Id: 5
+2026-08-03 17:04:18.558 +05:30 [WRN] Employee not found with Id: 5
+2026-08-03 17:04:22.253 +05:30 [INF] Fetching employee with Id: 6
+2026-08-03 17:04:22.255 +05:30 [WRN] Employee not found with Id: 6
+2026-08-03 17:04:25.201 +05:30 [INF] Fetching employee with Id: 1
+2026-08-03 17:04:25.207 +05:30 [INF] Employee found with Id: 1
+2026-08-03 17:04:40.883 +05:30 [ERR] Unhandled exception occurred
+System.Exception: Test exception from EmployeesController
+   at MyFirstCoreApp.Controllers.EmployeesController.TestError() in F:\C# Project\Dot Net Core\AspNetCoreLearning\MyFirstCoreApp\Controllers\EmployeesController.cs:line 59
+   at lambda_method11(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at MyFirstCoreApp.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in F:\C# Project\Dot Net Core\AspNetCoreLearning\MyFirstCoreApp\Middleware\ExceptionMiddleware.cs:line 21
+2026-08-03 18:13:52.198 +05:30 [ERR] Unhandled exception occurred
+System.Exception: Test exception from EmployeesController
+   at MyFirstCoreApp.Controllers.EmployeesController.TestError() in F:\C# Project\Dot Net Core\AspNetCoreLearning\MyFirstCoreApp\Controllers\EmployeesController.cs:line 62
+   at lambda_method9(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at MyFirstCoreApp.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in F:\C# Project\Dot Net Core\AspNetCoreLearning\MyFirstCoreApp\Middleware\ExceptionMiddleware.cs:line 21
+2026-08-03 18:13:54.906 +05:30 [INF] Fetching employee with Id: 1
+2026-08-03 18:13:54.910 +05:30 [INF] Employee found with Id: 1
